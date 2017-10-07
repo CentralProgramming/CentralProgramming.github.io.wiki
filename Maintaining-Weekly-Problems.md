@@ -1,0 +1,53 @@
+# Using phpMyAdmin
+
+After accessing cPanel, scroll down to the *Databases* subsection
+[[images/sql/finding-phpmyadmin.png|Finding phpMyAdmin]]
+
+Once you've been redirected, you can select the data base `cpc_db` through the sidebar or the *Database* tab.
+[[images/sql/phpmyadmin-home.png|phpMyAdmin Main Page]]
+
+To excucute commands, you'll need to go to the *SQL* tab.
+
+[[images/sql/phpmyadmin-database.png|phpMyAdmin Database Page]]
+
+[[images/sql/sql-queries-page.png|SQL Queries Page]]
+
+
+
+# Leaderboard
+## Adding User
+Copy and paste the following, replacing the italics with the corresponding values:
+```
+INSERT INTO leaderboard
+VALUES ("*username*", *points (int)*);
+```
+
+**Example**:
+
+[[images/sql/add-user-query.png|Adding a User Example]]
+
+## Updating Points
+Copy and paste the following, replacing the italics with the corresponding values:
+```
+UPDATE leaderboard
+SET score = *points (int)*
+WHERE user = "*username you're updating*";
+```
+
+**Example**:
+
+[[images/sql/update-leaderboard-query.png|Updating Leaderboard Example]]
+
+
+
+# Weekly Problems
+## Adding a Problem
+Copy and paste the following, replacing the italics with the corresponding values:
+```
+INSERT INTO past_probs (Prob_Date, Name, URL, Points, Time_Limit, Author, Description)
+VALUES (“*date problem went up*", "*name*", "*end of url*", *points (int)*, *time limit (int)*, "*author*", "*description*”);
+```
+
+**Example**:
+
+[[images/sql/add-problem-query.png|Adding a Problem Example]]
