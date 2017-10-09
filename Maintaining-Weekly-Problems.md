@@ -48,9 +48,10 @@ INSERT INTO past_probs (Prob_Date, Name, URL, Points, Time_Limit, Author, Descri
 VALUES (year-month-day, "*name*", "*end of url*", *points (int)*, *time limit (int)*, "*author*", "*description*”);
 ```
 
+> *end of url* is whatever is after *dmoj.ca/problem/*
+
+> To escape characters like quotes, use a back slash
+
 **Example**:
 
 [[images/sql/add-problem-query.png|Adding a Problem Example]]
-
-> *end of url* is whatever is after *dmoj.ca/problem/*
-> To escape characters like quotes, use a back slah
