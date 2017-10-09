@@ -1,12 +1,16 @@
 # Using phpMyAdmin
 
-After accessing cPanel, scroll down to the *Databases* subsection.
+After accessing cPanel, scroll down to the Databases subsection.
+
 [[images/sql/finding-phpmyadmin.png|Finding phpMyAdmin]]
 
-Once you've been redirected, you can select the data base `cpc_db` through the sidebar or the *Database* tab.
+
+Once you've been redirected, you can select the database `cpc_db` through the sidebar or the database tab.
+
 [[images/sql/phpmyadmin-home.png|phpMyAdmin Main Page]]
 
-To excucute commands, you'll need to go to the *SQL* tab.
+
+To execute commands, you'll need to go to the SQL tab.
 
 [[images/sql/phpmyadmin-database.png|phpMyAdmin Database Page]]
 
@@ -16,7 +20,7 @@ To excucute commands, you'll need to go to the *SQL* tab.
 ___
 # Leaderboard
 ## Adding User
-Copy and paste the following, replacing the *text* with the corresponding values:
+Copy and paste the following, replacing the \*text\* with the corresponding values:
 ```
 INSERT INTO leaderboard
 VALUES ("*username*", *points (int)*);
@@ -27,7 +31,7 @@ VALUES ("*username*", *points (int)*);
 [[images/sql/add-user-query.png|Adding a User Example]]
 
 ## Updating Points
-Copy and paste the following, replacing the *text* with the corresponding values:
+Copy and paste the following, replacing the \*text\* with the corresponding values:
 ```
 UPDATE leaderboard
 SET score = *points (int)*
@@ -42,13 +46,13 @@ WHERE user = "*username you're updating*";
 ___
 # Past Problems
 ## Adding a Problem
-Copy and paste the following, replacing the *text* with the corresponding values:
+Copy and paste the following, replacing the \*text\* with the corresponding values:
 ```
 INSERT INTO past_probs (Prob_Date, Name, URL, Points, Time_Limit, Author, Description)
 VALUES (year-month-day, "*name*", "*end of url*", *points (int)*, *time limit (int)*, "*author*", "*description*”);
 ```
 
-> *end of url* is whatever is after *dmoj.ca/problem/*
+> \*end of url\* is whatever is after *dmoj.ca/problem/*
 
 > To escape characters like quotes, use a back slash
 
