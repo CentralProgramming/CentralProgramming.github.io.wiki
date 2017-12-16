@@ -44,12 +44,12 @@ WHERE user = "*username you're updating*";
 
 
 ___
-# Past Problems
+# Weekly Problems
 ## Adding a Problem
 Copy and paste the following, replacing the \*text\* with the corresponding values:
 ```
 INSERT INTO past_probs (Prob_Date, Name, URL, Points, Time_Limit, Author, Description)
-VALUES (year-month-day, "*name*", "*end of url*", *points (int)*, *time limit (int)*, "*author*", "*description*”);
+VALUES ('year-month-day', "*name*", "*end of url*", *points (int)*, *time limit (int)*, "*author*", "*description*”);
 ```
 
 > \*end of url\* is whatever is after *dmoj.ca/problem/*
